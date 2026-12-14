@@ -4,6 +4,12 @@ Personal project (Dec 2026). Reproduction of an open-source tooth
 segmentation model, failure analysis of FDI numbering, and a
 structure-aware post-processing fix.
 
+![annotated panoramic radiograph](examples/sample_annotated.svg)
+
+*Example output on a many-missing-teeth case: FDI numbering after
+structure-aware decoding. Green boxes are accepted assignments; orange
+boxes are flagged by uncertainty triage for human review.*
+
 ## Problem
 
 Open-source YOLO tooth segmentation (Waheed007/dental-teeth-yolo26s-seg,
@@ -98,8 +104,11 @@ python3 visualize.py  # a_raw vs d_arch example panels
   This project did not train the segmentation model; the contribution
   is failure analysis + structure-aware decoding.
 - Data: DENTEX (Hamamci et al., MICCAI 2023 challenge), CC BY-NC-SA 4.0,
-  non-commercial research use. Images are not redistributed here;
-  scripts fetch them from the official release.
+  non-commercial research use. Evaluation images are not redistributed
+  here; scripts fetch them from the official release. The single
+  annotated example image above is derived from a DENTEX validation
+  image (via the liodon-ai/dental-panoramic-xray-yolo dataset) and
+  remains CC BY-NC-SA 4.0, not MIT.
 - Single base model, single dataset, hand-set prior hyper-parameters
   (inherited from the original case study, not tuned on the eval set).
   Not a clinical device; numbering output requires human review.
@@ -121,7 +130,9 @@ coverage. See REPORT.md v3 section.
 Code in this repository: MIT (see LICENSE). The base segmentation model
 (Waheed007/dental-teeth-yolo26s-seg) is AGPL-3.0 and is **not**
 redistributed here; `fetch_model.py` downloads it from Hugging Face.
-DENTEX data is CC BY-NC-SA 4.0 (non-commercial); no DENTEX images or
-annotations are redistributed here — evaluation scripts fetch the
-official release. `prior_gauss.json` contains aggregate statistics
+DENTEX data is CC BY-NC-SA 4.0 (non-commercial); evaluation images and
+annotations are not redistributed here — scripts fetch the official
+release. The one annotated example image
+(`examples/sample_annotated.svg`) is a DENTEX-derived image under
+CC BY-NC-SA 4.0 with attribution above. `prior_gauss.json` contains aggregate statistics
 (per-FDI centre mean/covariance) derived from the DENTEX prior split.
