@@ -4,11 +4,12 @@ Personal project (Dec 2026). Reproduction of an open-source tooth
 segmentation model, failure analysis of FDI numbering, and a
 structure-aware post-processing fix.
 
-![annotated panoramic radiograph](examples/sample_annotated.svg)
+![before and after structure-aware decoding](examples/before_after.svg)
 
-*Example output on a many-missing-teeth case: FDI numbering after
-structure-aware decoding. Green boxes are accepted assignments; orange
-boxes are flagged by uncertainty triage for human review.*
+*Same many-missing-teeth case, before and after. Top: raw model output
+assigns FDI 12, 14, 37 and 47 twice each (red). Bottom: structure-aware
+decoding gives one tooth per FDI slot; orange boxes are flagged by
+uncertainty triage for human review.*
 
 ## Problem
 
@@ -83,7 +84,7 @@ python3 fetch_model.py          # downloads the AGPL-3.0 base model from Hugging
 python3 run_chart.py your_panoramic.png
 ```
 
-Example output (chart only, no patient image redistributed):
+Example structured-chart output for the case above:
 
 ![sample chart](examples/sample_chart.svg)
 
@@ -133,6 +134,7 @@ redistributed here; `fetch_model.py` downloads it from Hugging Face.
 DENTEX data is CC BY-NC-SA 4.0 (non-commercial); evaluation images and
 annotations are not redistributed here — scripts fetch the official
 release. The one annotated example image
-(`examples/sample_annotated.svg`) is a DENTEX-derived image under
+(`examples/before_after.svg`, also kept as
+`examples/sample_annotated.svg`) is a DENTEX-derived image under
 CC BY-NC-SA 4.0 with attribution above. `prior_gauss.json` contains aggregate statistics
 (per-FDI centre mean/covariance) derived from the DENTEX prior split.
