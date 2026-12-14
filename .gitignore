@@ -1,0 +1,12 @@
+*.onnx
+*.pt
+sample_pano*.png
+*_annotated.png
+dentex_eval/xrays/
+dentex_eval/detections.npz
+dentex_eval/split.json
+dentex_eval/train_quadrant_enumeration.json
+dentex_eval/zip_index.json
+dentex_eval/figures/
+dentex_eval/_prior_fold.json
+__pycache__/

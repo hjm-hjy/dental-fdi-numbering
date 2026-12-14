@@ -1,0 +1,23 @@
+{
+ "margin_threshold": 2.8175768849032394,
+ "eval_assigned": 8612,
+ "eval_errors": 1456,
+ "flag_rate": 0.08987459359033906,
+ "error_rate_flagged": 0.4263565891472868,
+ "error_rate_unflagged": 0.14365909670834398,
+ "error_capture": 0.22664835164835165,
+ "error_capture_by_confidence": 0.25961538461538464,
+ "absent_slots": 988,
+ "absent_flagged": 257,
+ "absent_flagged_gt_present_rate": 0.46303501945525294,
+ "absent_unflagged_gt_present_rate": 0.26265389876880985,
+ "decided_slot_accuracy": 0.9495857159528533,
+ "decided_slot_coverage": 0.8926041666666666,
+ "combined_flag_rate": 0.09208081746400372,
+ "combined_error_rate_flagged": 0.4728877679697352,
+ "combined_error_rate_unflagged": 0.1382529735260264,
+ "combined_error_capture": 0.25755494505494503,
+ "threshold_p_error": 0.25040308677751794,
+ "combined_decided_slot_accuracy": 0.9512280701754386,
+ "combined_decided_slot_coverage": 0.890625
+}

@@ -1,0 +1,625 @@
+{
+ "schema": "dental-chart/v1",
+ "image": "sample_pano.png",
+ "method": "gaussian arch prior + Hungarian + order constraint",
+ "uncertainty_threshold": 0.25040308677751794,
+ "teeth": [
+  {
+   "fdi": 18,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.825,
+   "margin": 4.215,
+   "p_error": 0.135,
+   "box": [
+    0.2191,
+    0.3397,
+    0.2524,
+    0.4716
+   ],
+   "centre": [
+    0.2358,
+    0.4056
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 17,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.854,
+   "margin": 3.26,
+   "p_error": 0.127,
+   "box": [
+    0.249,
+    0.3312,
+    0.2991,
+    0.4919
+   ],
+   "centre": [
+    0.274,
+    0.4115
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 16,
+   "state": "absent",
+   "proposed_state": "absent",
+   "confidence": null,
+   "margin": null,
+   "p_error": null,
+   "box": null,
+   "centre": null,
+   "candidate_score": 0.005,
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 15,
+   "state": "uncertain",
+   "proposed_state": "present",
+   "confidence": 0.438,
+   "margin": 1.482,
+   "p_error": 0.28,
+   "box": [
+    0.342,
+    0.367,
+    0.3798,
+    0.5377
+   ],
+   "centre": [
+    0.3609,
+    0.4523
+   ],
+   "needs_review": true,
+   "review_reason": "high predicted error probability (low confidence / small margin)"
+  },
+  {
+   "fdi": 14,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.89,
+   "margin": 4.534,
+   "p_error": 0.122,
+   "box": [
+    0.3751,
+    0.3776,
+    0.4108,
+    0.5312
+   ],
+   "centre": [
+    0.3929,
+    0.4544
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 13,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.733,
+   "margin": 3.477,
+   "p_error": 0.158,
+   "box": [
+    0.4073,
+    0.3293,
+    0.446,
+    0.5329
+   ],
+   "centre": [
+    0.4267,
+    0.4311
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 12,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.777,
+   "margin": 4.014,
+   "p_error": 0.147,
+   "box": [
+    0.4415,
+    0.3525,
+    0.4783,
+    0.5441
+   ],
+   "centre": [
+    0.4599,
+    0.4483
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 11,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.799,
+   "margin": 4.541,
+   "p_error": 0.142,
+   "box": [
+    0.4744,
+    0.3426,
+    0.5181,
+    0.5436
+   ],
+   "centre": [
+    0.4963,
+    0.4431
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 21,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.868,
+   "margin": 4.405,
+   "p_error": 0.126,
+   "box": [
+    0.5184,
+    0.3339,
+    0.5572,
+    0.5342
+   ],
+   "centre": [
+    0.5378,
+    0.4341
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 22,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.858,
+   "margin": 4.208,
+   "p_error": 0.128,
+   "box": [
+    0.5569,
+    0.3417,
+    0.5883,
+    0.5347
+   ],
+   "centre": [
+    0.5726,
+    0.4382
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 23,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.781,
+   "margin": 3.816,
+   "p_error": 0.145,
+   "box": [
+    0.5897,
+    0.3329,
+    0.6323,
+    0.5304
+   ],
+   "centre": [
+    0.611,
+    0.4316
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 24,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.853,
+   "margin": 3.679,
+   "p_error": 0.128,
+   "box": [
+    0.6275,
+    0.3485,
+    0.6682,
+    0.5238
+   ],
+   "centre": [
+    0.6478,
+    0.4361
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 25,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.937,
+   "margin": 3.718,
+   "p_error": 0.113,
+   "box": [
+    0.661,
+    0.3302,
+    0.7024,
+    0.5177
+   ],
+   "centre": [
+    0.6817,
+    0.4239
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 26,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.914,
+   "margin": 3.401,
+   "p_error": 0.116,
+   "box": [
+    0.6993,
+    0.3358,
+    0.7536,
+    0.4966
+   ],
+   "centre": [
+    0.7264,
+    0.4162
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 27,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.862,
+   "margin": 3.315,
+   "p_error": 0.126,
+   "box": [
+    0.7525,
+    0.2973,
+    0.8015,
+    0.475
+   ],
+   "centre": [
+    0.777,
+    0.3861
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 28,
+   "state": "absent",
+   "proposed_state": "absent",
+   "confidence": null,
+   "margin": null,
+   "p_error": null,
+   "box": null,
+   "centre": null,
+   "candidate_score": 0.001,
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 48,
+   "state": "uncertain",
+   "proposed_state": "present",
+   "confidence": 0.432,
+   "margin": 4.02,
+   "p_error": 0.305,
+   "box": [
+    0.2247,
+    0.5125,
+    0.3054,
+    0.6411
+   ],
+   "centre": [
+    0.2651,
+    0.5768
+   ],
+   "needs_review": true,
+   "review_reason": "high predicted error probability (low confidence / small margin)"
+  },
+  {
+   "fdi": 47,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.701,
+   "margin": 4.191,
+   "p_error": 0.169,
+   "box": [
+    0.2647,
+    0.5388,
+    0.3582,
+    0.6833
+   ],
+   "centre": [
+    0.3115,
+    0.611
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 46,
+   "state": "uncertain",
+   "proposed_state": "absent",
+   "confidence": null,
+   "margin": null,
+   "p_error": null,
+   "box": null,
+   "centre": null,
+   "candidate_score": 0.029,
+   "needs_review": true,
+   "review_reason": "candidate detection lost assignment; tooth may be present"
+  },
+  {
+   "fdi": 45,
+   "state": "absent",
+   "proposed_state": "absent",
+   "confidence": null,
+   "margin": null,
+   "p_error": null,
+   "box": null,
+   "centre": null,
+   "candidate_score": 0.003,
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 44,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.771,
+   "margin": 4.519,
+   "p_error": 0.149,
+   "box": [
+    0.4087,
+    0.5695,
+    0.4436,
+    0.7394
+   ],
+   "centre": [
+    0.4261,
+    0.6544
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 43,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.845,
+   "margin": 4.154,
+   "p_error": 0.131,
+   "box": [
+    0.4486,
+    0.5583,
+    0.4863,
+    0.7397
+   ],
+   "centre": [
+    0.4674,
+    0.649
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 42,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.863,
+   "margin": 3.612,
+   "p_error": 0.126,
+   "box": [
+    0.488,
+    0.5565,
+    0.5143,
+    0.6995
+   ],
+   "centre": [
+    0.5012,
+    0.628
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 41,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.847,
+   "margin": 3.282,
+   "p_error": 0.129,
+   "box": [
+    0.5144,
+    0.5588,
+    0.5381,
+    0.6971
+   ],
+   "centre": [
+    0.5262,
+    0.6279
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 31,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.79,
+   "margin": 3.263,
+   "p_error": 0.142,
+   "box": [
+    0.5387,
+    0.5489,
+    0.561,
+    0.7119
+   ],
+   "centre": [
+    0.5499,
+    0.6304
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 32,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.886,
+   "margin": 3.556,
+   "p_error": 0.122,
+   "box": [
+    0.557,
+    0.5389,
+    0.5848,
+    0.7141
+   ],
+   "centre": [
+    0.5709,
+    0.6265
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 33,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.914,
+   "margin": 3.71,
+   "p_error": 0.117,
+   "box": [
+    0.5808,
+    0.5646,
+    0.6215,
+    0.7602
+   ],
+   "centre": [
+    0.6011,
+    0.6624
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 34,
+   "state": "uncertain",
+   "proposed_state": "present",
+   "confidence": 0.215,
+   "margin": -1.395,
+   "p_error": 0.459,
+   "box": [
+    0.6188,
+    0.5634,
+    0.6537,
+    0.7496
+   ],
+   "centre": [
+    0.6362,
+    0.6565
+   ],
+   "needs_review": true,
+   "review_reason": "high predicted error probability (low confidence / small margin)"
+  },
+  {
+   "fdi": 35,
+   "state": "uncertain",
+   "proposed_state": "present",
+   "confidence": 0.016,
+   "margin": -3.061,
+   "p_error": 0.98,
+   "box": [
+    0.6195,
+    0.563,
+    0.653,
+    0.7406
+   ],
+   "centre": [
+    0.6363,
+    0.6518
+   ],
+   "needs_review": true,
+   "review_reason": "high predicted error probability (low confidence / small margin)"
+  },
+  {
+   "fdi": 36,
+   "state": "absent",
+   "proposed_state": "absent",
+   "confidence": null,
+   "margin": null,
+   "p_error": null,
+   "box": null,
+   "centre": null,
+   "candidate_score": 0.006,
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 37,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.922,
+   "margin": 4.228,
+   "p_error": 0.116,
+   "box": [
+    0.707,
+    0.5152,
+    0.7916,
+    0.6806
+   ],
+   "centre": [
+    0.7493,
+    0.5979
+   ],
+   "needs_review": false,
+   "review_reason": null
+  },
+  {
+   "fdi": 38,
+   "state": "present",
+   "proposed_state": "present",
+   "confidence": 0.685,
+   "margin": 3.787,
+   "p_error": 0.173,
+   "box": [
+    0.7601,
+    0.4797,
+    0.8327,
+    0.6253
+   ],
+   "centre": [
+    0.7964,
+    0.5525
+   ],
+   "needs_review": false,
+   "review_reason": null
+  }
+ ],
+ "summary": {
+  "present": 23,
+  "absent": 4,
+  "uncertain": 5,
+  "review_list": [
+   15,
+   48,
+   46,
+   34,
+   35
+  ]
+ }
+}
